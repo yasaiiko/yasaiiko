@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://matriu.pages.dev"><img src="https://img.shields.io/badge/matriu.pages.dev-0b0f17?style=for-the-badge&logo=cloudflarepages&logoColor=22d3ee" alt="matriu.pages.dev"></a>
   <a href="https://usevetto.com"><img src="https://img.shields.io/badge/usevetto.com-0b0f17?style=for-the-badge&logo=shieldsdotio&logoColor=34d399" alt="usevetto.com"></a>
+  <a href="https://spainodds.com/?utm_source=github_profile"><img src="https://img.shields.io/badge/spainodds.com-0b0f17?style=for-the-badge&logo=json&logoColor=f87171" alt="spainodds.com"></a>
   <a href="https://www.linkedin.com/in/vcarrioncardete/"><img src="https://img.shields.io/badge/LinkedIn-0b0f17?style=for-the-badge&logo=linkedin&logoColor=a78bfa" alt="LinkedIn"></a>
   <a href="https://t.me/unrealizedpnl"><img src="https://img.shields.io/badge/Telegram-0b0f17?style=for-the-badge&logo=telegram&logoColor=fbbf24" alt="Telegram"></a>
   <img src="https://komarev.com/ghpvc/?username=yasaiiko&style=for-the-badge&color=0b0f17&label=VIEWS" alt="Profile views">
